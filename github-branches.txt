@@ -1,0 +1,4 @@
+-Git-and-GitHub$ git branch -vv
+  bug-fix-revert 2065a26 Revert "Update copyright year in README"
+  bug-fix-typo   d1020ec [origin/bug-fix-typo] Fix copyright year in README
+* main           d1020ec [origin/main: ahead 2] Fix copyright year in README

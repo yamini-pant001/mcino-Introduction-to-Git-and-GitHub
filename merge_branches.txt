@@ -1,0 +1,10 @@
+
+git checkout main
+git merge bug-fix-typo
+
+Output:
+
+Updating 2065a26..d1020ec
+Fast-forward
+README.md | 2 +-
+1 file changed, 1 insertion(+), 1 deletion(-)
